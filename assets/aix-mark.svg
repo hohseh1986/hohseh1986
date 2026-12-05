@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 360" width="900" height="360" role="img"><title>AIX</title><defs>
+<linearGradient id="aix-aleft" x1="0" y1="1" x2="0.85" y2="0"><stop offset="0" stop-color="#1047FF"/><stop offset=".35" stop-color="#0476FB"/><stop offset=".75" stop-color="#00C9FF"/><stop offset="1" stop-color="#08E5FB"/></linearGradient>
+<linearGradient id="aix-aright" x1="0" y1=".9" x2="1" y2=".2"><stop offset="0" stop-color="#0C46EE"/><stop offset=".62" stop-color="#0E65FF"/><stop offset="1" stop-color="#29D6FC"/></linearGradient>
+<linearGradient id="aix-itop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#04ECF6"/><stop offset="1" stop-color="#1466FC"/></linearGradient>
+<linearGradient id="aix-istem" x1=".05" y1="0" x2=".8" y2="1"><stop stop-color="#02E5FF"/><stop offset=".47" stop-color="#1789FF"/><stop offset="1" stop-color="#0844E9"/></linearGradient>
+<linearGradient id="aix-xback" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#31D5FF"/><stop offset=".3" stop-color="#0D79FF"/><stop offset=".7" stop-color="#0656E8"/><stop offset="1" stop-color="#0752F7"/></linearGradient>
+<linearGradient id="aix-xfront" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#125BF4"/><stop offset=".4" stop-color="#069EFA"/><stop offset=".7" stop-color="#16D6FB"/><stop offset="1" stop-color="#08DDF5"/></linearGradient>
+<linearGradient id="aix-stroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#97FFFF"/><stop offset=".45" stop-color="#18C7FF"/><stop offset="1" stop-color="#2E75FF"/></linearGradient>
+<linearGradient id="aix-facet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4CEFFF" stop-opacity=".19"/><stop offset=".55" stop-color="#1456FF" stop-opacity="0"/><stop offset="1" stop-color="#1EB5FF" stop-opacity=".15"/></linearGradient>
+<g id="mk-a">
+<path d="M255 77 L412 342 H330 L219 148 Z" fill="url(#aix-aright)" stroke="url(#aix-stroke)" stroke-width="1.4"/>
+<path d="M8 342 L225 21 L260 78 L95 342 Z" fill="url(#aix-aleft)" stroke="url(#aix-stroke)" stroke-width="1.7"/>
+<path d="M8 342 L225 21 L260 78 L95 342 Z" fill="url(#aix-facet)"/>
+<path d="M8 341.5 H95 L260 78" fill="none" stroke="#83F7FF" stroke-opacity=".82" stroke-width="1"/>
+</g>
+<g id="mk-i">
+<path d="M439 21 L502 60 L502 96 L439 93 Z" fill="url(#aix-itop)" stroke="url(#aix-stroke)" stroke-width="1.7"/>
+<path d="M439 117 L502 120 L502 342 L439 342 Z" fill="url(#aix-istem)" stroke="url(#aix-stroke)" stroke-width="1.7"/>
+<path d="M439 118 L439 341 H442" stroke="#91FFFF" stroke-opacity=".77" stroke-width="1.2" fill="none"/>
+</g>
+<g id="mk-x">
+<path d="M522 36 L606 32 L860 342 H773 Z" fill="url(#aix-xback)" stroke="url(#aix-stroke)" stroke-width="1.65"/>
+<path d="M606 32 L860 342 H773 L574 93 Z" fill="url(#aix-facet)"/>
+<path d="M791 32 H879 L615 342 H528 Z" fill="url(#aix-xfront)" stroke="url(#aix-stroke)" stroke-width="1.7"/>
+<path d="M879 32 L615 342 H528" fill="none" stroke="#71F5FF" stroke-opacity=".73" stroke-width="1.2"/>
+</g>
+<symbol id="aix-mark" viewBox="0 0 900 360"><use href="#mk-a"/><use href="#mk-i"/><use href="#mk-x"/></symbol>
+<symbol id="aix-a" viewBox="0 14 420 336"><use href="#mk-a"/></symbol>
+<symbol id="aix-i" viewBox="431 14 79 336"><use href="#mk-i"/></symbol>
+<symbol id="aix-x" viewBox="514 14 373 336"><use href="#mk-x"/></symbol>
+<symbol id="ic-chat" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.2c0 3 2.6 5.6 5.6 5.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="ic-send" viewBox="0 0 24 24"><path d="M21 3 3 10.5l6.5 2.5L12 20l9-17ZM9.5 13 21 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="ic-tick" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="ic-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.5 4 5.5 4 9s-1.3 6.5-4 9c-2.7-2.5-4-5.5-4-9s1.3-6.5 4-9Z"/></g></symbol>
+<symbol id="ic-horn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.2v3.6a1 1 0 0 0 1 1H7l10 4.2V5L7 9.2H4.5a1 1 0 0 0-1 1ZM8.2 15.3l1 4.2h2.4l-.8-3.2M20.5 10v4"/></g></symbol>
+<symbol id="ic-bot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="8" width="15" height="11" rx="3.2"/><path d="M12 8V4.8M9.3 12.6v1.8M14.7 12.6v1.8M2 12.5v2.5M22 12.5v2.5"/><circle cx="12" cy="3.6" r="1.2"/></g></symbol>
+
+<linearGradient id="ghost-gradient" gradientUnits="userSpaceOnUse" x1="0" x2="900" y1="0" y2="360"><stop stop-color="var(--sky)"/><stop offset="1" stop-color="var(--blue)"/></linearGradient>
+<mask id="ghost-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="360" style="mask-type:alpha"><use href="#aix-mark" width="900" height="360"/></mask>
+<symbol id="ghost-mark" viewBox="0 0 900 360"><rect width="900" height="360" fill="url(#ghost-gradient)" mask="url(#ghost-mask)"/></symbol>
+<symbol fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></symbol>
+<symbol fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="i-type" viewBox="0 0 24 24"><path d="M2 18 7 5l5 13M4 13h6m5-2c4-2 6 0 6 2v5m0-5c-7-2-8 5-4 5 2 0 4-1 4-3"/></symbol>
+<symbol fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="i-key" viewBox="0 0 24 24"><circle cx="7" cy="10" r="4"/><path d="M11 10h11m-3 0v4m-4-4v3"/></symbol>
+<symbol fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.5"/></symbol>
+<symbol fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1"/><path d="m3 18 5-5 3 3 5-7 5 7"/></symbol>
+<symbol fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+<symbol fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" id="i-play" viewBox="0 0 24 24"><path d="m7 3 14 9-14 9z"/></symbol>
+<symbol id="ic-work" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></g></symbol><symbol id="ic-about" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.6 18.2c1.2-2.2 3.1-3.3 5.4-3.3s4.2 1.1 5.4 3.3"/></g></symbol><symbol id="ic-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M7 16.5V11M12 16.5V6M17 16.5v-3.5"/></g></symbol><symbol id="ic-window" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M3 9h18M6 6.8h.01M8.5 6.8h.01"/></g></symbol><symbol id="ic-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></g></symbol><symbol id="ic-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5Z"/><path d="M14 3.5v5h5M8.5 13h7M8.5 16.5h5"/></g></symbol><symbol id="ic-in" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16M8 7.6v.01M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6v3"/></g></symbol><symbol id="ic-fb" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 8H16V4.6c-.5-.1-1.5-.1-2.3-.1-2.3 0-3.7 1.4-3.7 3.9V11H7.5v3.6H10v6h3.6v-6h2.3l.4-3.6h-2.7V8.9c0-.6.3-.9.9-.9Z"/></g></symbol></defs><use href="#aix-mark" xlink:href="#aix-mark" width="900" height="360"/></svg>
